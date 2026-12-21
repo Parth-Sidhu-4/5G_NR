@@ -1,0 +1,4 @@
+gurobi_credentials.py
+__pycache__/
+*.pyc
+results/
